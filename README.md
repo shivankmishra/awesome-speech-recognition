@@ -26,6 +26,7 @@ This is a collection of speech recognition papers, books, software, and other re
 ## Software
 
 * [Kaldi](http://kaldi-asr.org/doc/index.html): Kaldi is a toolkit for speech recognition, intended for use by speech recognition researchers and professionals.
+* [ASR Transcriber](https://github.com/Yang-YTY123/asr-transcriber): Windows desktop app for offline audio/video transcription with Qwen3-ASR or faster-whisper and SRT export.
 
 
 ## Books
